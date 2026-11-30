@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: ghapi
-  version: "2.1.5"
+  version: "2.1.6"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/ghapi-${{ version }}.tar.gz
-  sha256: 39f8828d632da6604797a564d8397dce721b5030b10c201c2d22256c0c58e484
+  sha256: 93ed92f2b0811694b030b4294fdd2ca671c07b6862426a6d2a057744dc618152
 
 build:
   number: 0
@@ -33,7 +33,7 @@ requirements:
     - python >=${{ python_min }}
     - fastcore >=2.2.23
     - fasttransport >=0.0.2
-    - fastspec >=0.2.5
+    - fastspec >=0.2.12
 
 tests:
   - python:
