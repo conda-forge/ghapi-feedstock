@@ -33,7 +33,7 @@ requirements:
     - python >=${{ python_min }}
     - fastcore >=2.2.23
     - fasttransport >=0.0.2
-    - fastspec >=0.2.5
+    - fastspec >=0.2.12
 
 tests:
   - python:
