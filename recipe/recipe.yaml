@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: ghapi
-  version: "2.1.16"
+  version: "2.1.18"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/ghapi-${{ version }}.tar.gz
-  sha256: e6ddee30677bb58d5cab102311915b865c26513029b4b7cf43ff147f9bd57c2a
+  sha256: 6a58db375d77b5fe06f604e7832551acbe486468b56c169c00584abcd2cf6da7
 
 build:
   number: 0
